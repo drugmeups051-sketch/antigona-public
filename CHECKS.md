@@ -11,7 +11,14 @@ Chromium запустил новую симуляцию на сайте. Тре�
 | RU | 390 px | 390 px | 4 | 5 |
 | EN | 1360 px | 1360 px | 4 | 5 |
 
-Only the new video was tested for playback. Проверено воспроизведение только нового ролика.
+## Repeat run · Повторная проверка · 2026-12-22
+
+- **RU → EN → RU** — Chromium, 390 px. The language switch kept `#motion` on both transitions. При смене языка дважды сохранился раздел симуляции.
+- **Video / Видео** — Chromium played the 12 s simulation. FFmpeg decoded all five embedded videos to the last frame without errors. Браузер воспроизвёл новую симуляцию. FFmpeg полностью декодировал два вступительных видео по 864 кадра, два ролика CLI по 432 кадра и симуляцию из 216 кадров.
+- **Links / Ссылки** — [Telegram](https://t.me/AntigonaAI_bot) displayed the Antigona bot and its start button. [GitHub](https://github.com/drugmeups051-sketch/antigona-public) opened publicly. Telegram показал карточку и кнопку запуска бота. Публичный репозиторий открылся без входа.
+- **Load / Загрузка** — The first EN navigation exceeded the 5.5 s test timeout. The repeat run loaded RU in 4.3 s and EN in 6.7 s with a 30 s timeout. При первом запуске английская страница не уложилась в лимит 5,5 с. Повторный запуск с лимитом 30 с занял 4,3 с для RU и 6,7 с для EN.
+
+These are individual browser runs on simulated screens. No bot message was sent. Отдельные прогоны на эмулированных экранах. Ответ бота и работа на физическом телефоне не проверялись.
 
 ## Earlier check / Предыдущая проверка
 
