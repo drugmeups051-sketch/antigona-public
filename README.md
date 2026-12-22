@@ -1,5 +1,7 @@
 # Antigona · Core + World
 
+[![World demo](https://img.shields.io/badge/WORLD-12s%20DEMO-65EBD0?style=for-the-badge&labelColor=162039)](https://antigona.org/#motion) [![RU](https://img.shields.io/badge/RU-12%20сек-BAABFF?style=for-the-badge&labelColor=162039)](https://antigona.org/?lang=ru#motion)
+
 [Presentation · Презентация](PRESENTATION.md) · [Checks · Проверки](CHECKS.md)
 
 [English](https://antigona.org/) · [Русский](https://antigona.org/?lang=ru) · [Telegram @AntigonaAI_bot](https://t.me/AntigonaAI_bot)
@@ -7,6 +9,12 @@
 Core handles tasks from Telegram and the terminal. A verifier checks the result. World visualizes events in a read-only 2D office.
 
 Core принимает задачи из Telegram и терминала. Верификатор проверяет результат. World показывает события в 2D-офисе в режиме наблюдения.
+
+| 01 · Request / Запрос | 02 · Execution / Выполнение | 03 · Verification / Проверка |
+|---|---|---|
+| Telegram / CLI | Agent / Агент | Verifier / Верификатор |
+
+[Watch the illustrated workflow](https://antigona.org/#motion) · [Посмотреть симуляцию](https://antigona.org/?lang=ru#motion)
 
 ## Watch / Посмотреть
 
