@@ -1,5 +1,7 @@
 # Antigona · Core + World
 
+[Presentation · Презентация](PRESENTATION.md) · [Checks · Проверки](CHECKS.md)
+
 [English](https://antigona.org/) · [Русский](https://antigona.org/?lang=ru) · [Telegram @AntigonaAI_bot](https://t.me/AntigonaAI_bot)
 
 Core handles tasks from Telegram and the terminal. A verifier checks the result. World visualizes events in a read-only 2D office.
