@@ -1,6 +1,6 @@
 # Antigona · A task in three scenes / Задача в трёх сценах
 
-[Interactive demo](https://antigona.org/#atlas) · [Интерактивная демонстрация](https://antigona.org/?lang=ru#atlas)
+[World screen recordings](https://antigona.org/#motion) · [Записи экрана World](https://antigona.org/?lang=ru#motion)
 
 ## 01 · Request / Запрос
 
@@ -22,8 +22,8 @@ Core запускает проверку. В записи терминала п�
 
 ## 03 · Verification / Проверка результата
 
-The verifier decides whether to close the task. World displays events without controlling agents. The website animation illustrates the process using simulated events.
+The verifier decides whether to close the task. World displays events without controlling agents. The 22 December website simulation illustrated the process using simulated events; the current gallery contains screen recordings and screenshots.
 
-Верификатор решает, можно ли закрыть задачу. World показывает события без управления агентами. На сайте процесс показан на вымышленных событиях.
+Верификатор решает, можно ли закрыть задачу. World показывает события без управления агентами. Симуляция сайта от 22 декабря показывала процесс на демонстрационных событиях; текущая галерея содержит записи и скриншоты.
 
 [Browser test scope and results / Что проверили в браузере](CHECKS.md)

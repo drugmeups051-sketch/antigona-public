@@ -1,3 +1,16 @@
+# Public homepage navigation · 2026-12-23 / Навигация публичной главной
+
+[EN](https://antigona.org/) · [RU](https://antigona.org/?lang=ru)
+
+- Chromium opened both language versions. The current gallery contains World, CLI, n8n and Telegram sections, and five video elements were present. In RU, choosing «Смотреть CLI» selected the CLI gallery. The active gallery anchor is `#motion`.
+- Chromium открыл обе языковые версии. В текущей галерее есть World, CLI, n8n и Telegram, на странице пять видеоэлементов. Кнопка «Смотреть CLI» переключила галерею на CLI. Действующий адрес галереи — `#motion`.
+- The earlier `#atlas` demo links were outdated; documentation now points to the current gallery. These navigation observations do not verify playback, live bot delivery, physical-phone behavior, or release acceptance.
+- Прежние ссылки на демонстрацию `#atlas` устарели; документация ведёт в текущую галерею. Сверка навигации не доказывает воспроизведение видео, доставку ответа ботом, работу на физическом телефоне или готовность релиза.
+
+---
+
+Historical evidence below concerns the previous page version. / Ниже исторические результаты для предыдущей версии страницы.
+
 # World · 12 s · 2026-12-22
 
 [EN](https://antigona.org/#motion) · [RU](https://antigona.org/?lang=ru#motion)

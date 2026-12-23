@@ -1,6 +1,6 @@
 # Antigona · Core + World
 
-[![World demo](https://img.shields.io/badge/WORLD-12s%20DEMO-65EBD0?style=for-the-badge&labelColor=162039)](https://antigona.org/#motion) [![RU](https://img.shields.io/badge/RU-12%20сек-BAABFF?style=for-the-badge&labelColor=162039)](https://antigona.org/?lang=ru#motion)
+[![World recordings](https://img.shields.io/badge/WORLD-RECORDINGS-65EBD0?style=for-the-badge&labelColor=162039)](https://antigona.org/#motion) [![RU](https://img.shields.io/badge/RU-%D0%97%D0%90%D0%9F%D0%98%D0%A1%D0%98-BAABFF?style=for-the-badge&labelColor=162039)](https://antigona.org/?lang=ru#motion)
 
 [Presentation · Презентация](PRESENTATION.md) · [Checks · Проверки](CHECKS.md)
 
@@ -14,7 +14,7 @@ Core принимает задачи из Telegram и терминала. Вер
 |---|---|---|
 | Telegram / CLI | Agent / Агент | Verifier / Верификатор |
 
-[Watch the illustrated workflow](https://antigona.org/#motion) · [Посмотреть симуляцию](https://antigona.org/?lang=ru#motion)
+[Watch World recordings](https://antigona.org/#motion) · [Посмотреть записи World](https://antigona.org/?lang=ru#motion)
 
 ## Watch / Посмотреть
 
@@ -22,9 +22,16 @@ Core принимает задачи из Telegram и терминала. Вер
 |---|---|---|
 | Project presentation · Презентация | [36 s](https://antigona.org/#video-en) | [36 с](https://antigona.org/?lang=ru#video-ru) |
 | Skill validation · Проверка навыка | [CLI](https://antigona.org/#cli-demo-en) | [CLI](https://antigona.org/?lang=ru#cli-demo-ru) |
-| Task simulation · Симуляция задачи | [3 steps](https://antigona.org/#atlas) | [3 шага](https://antigona.org/?lang=ru#atlas) |
+| World screen recordings · Записи World | [Gallery](https://antigona.org/#motion) | [Галерея](https://antigona.org/?lang=ru#motion) |
 
-## 2026-12-22 · Updates / Обновления
+## 2026-12-23 · Updates / Обновления
+
+- The public home page now has screen recordings and screenshots of World, CLI, n8n and Telegram. The dated World tour is 42 seconds.
+- На главной странице появились записи экрана и скриншоты World, CLI, n8n и Telegram. Обзор World от 23 декабря длится 42 секунды.
+- The test results on the home page are attached to the indicated revisions; they do not establish production release readiness.
+- Результаты тестов на главной относятся к указанным версиям и не означают готовность рабочего релиза.
+
+## 2026-12-22 · Earlier updates / Предыдущие обновления
 
 - World now has a three-step simulation with pause and manual navigation. It uses illustrative events.
 - На сайте появилась симуляция World с паузой и переключением трёх этапов. События демонстрационные.
