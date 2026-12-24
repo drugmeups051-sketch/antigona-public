@@ -24,6 +24,24 @@ Core принимает задачи из Telegram и терминала. Вер
 | Skill validation · Проверка навыка | [CLI](https://antigona.org/#cli-demo-en) | [CLI](https://antigona.org/?lang=ru#cli-demo-ru) |
 | World screen recordings · Записи World | [Gallery](https://antigona.org/#motion) | [Галерея](https://antigona.org/?lang=ru#motion) |
 
+## 2026-12-24 · Agent Vault — access experiments / Эксперименты с доступом
+
+Agent Vault is a separate authentication and credential-broker prototype. An Android application approves a one-time request using a device-bound signing key. The current integration experiments expose only read-only fixtures, not production data or editor access.
+
+Agent Vault — отдельный прототип подтверждения входа и посредника для секретов. Android-приложение подтверждает одноразовый запрос ключом, привязанным к устройству. В текущих интеграционных экспериментах доступно только чтение тестовых данных; рабочие данные и редактирование не подключены.
+
+| Service / Сервис | Confirmed in isolated TEST / Подтверждено в TEST |
+|---|---|
+| World | Physical Android login and test agent list / Вход с телефона и список тестовых агентов |
+| n8n | Physical Android login and read-only workflow list / Вход с телефона и список воркфлоу для чтения |
+| Hermes | Physical Android login and read-only session list / Вход с телефона и список сессий для чтения |
+
+15 automated checks passed across the three test backends. Physical Android read-only TEST login was confirmed for all three services. Native application login, editor access and production rollout are not claimed.
+
+15 автоматических проверок прошли на трёх тестовых сервисах. На физическом Android подтверждён тестовый вход для чтения во все три сервиса. Собственный вход приложений, доступ к редактированию и рабочий запуск не заявлены.
+
+[Detailed verification scope / Границы проверки](CHECKS.md#agent-vault-test--2026-12-24)
+
 ## 2026-12-23 · Updates / Обновления
 
 - The public home page now has screen recordings and screenshots of World, CLI, n8n and Telegram. The dated World tour is 42 seconds.

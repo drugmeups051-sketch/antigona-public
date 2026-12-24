@@ -1,3 +1,23 @@
+# Agent Vault TEST · 2026-12-24
+
+The separate access prototype was tested on isolated copies with synthetic data. These are engineering checks, not production release acceptance. / Отдельный прототип входа проверен на изолированных копиях с синтетическими данными. Это инженерные проверки, а не приёмка рабочего релиза.
+
+| Evidence / Доказательство | Result / Результат | Scope / Границы |
+|---|---|---|
+| World phone login / Вход с телефона | PASS | Physical Android, browser session created, two fixture agents displayed / Физический Android, создана браузерная сессия, видны два тестовых агента |
+| Three backends / Три сервиса | 15 PASS | Local automated checks, actual isolated World, n8n and Hermes backends / Локальные автоматические проверки на изолированных серверных копиях |
+| n8n HTTPS | PASS | Local software signing key, two inactive fixture workflows, read-only / Локальная программная подпись, два неактивных воркфлоу, только чтение |
+| Hermes HTTPS | PASS | Local software signing key, two fixture sessions, read-only / Локальная программная подпись, две тестовые сессии, только чтение |
+| n8n phone / Телефон | PASS | Physical Android approval and browser session; HTML and JSON show two inactive fixture workflows / Подтверждение на Android и браузерная сессия; в HTML и JSON видны два неактивных тестовых воркфлоу |
+| Hermes phone / Телефон | PASS | Physical Android approval and browser session; two completed synthetic Dashboard sessions displayed / Подтверждение на Android и браузерная сессия; видны две завершённые синтетические сессии Dashboard |
+| Native application login and production rollout / Собственный вход и рабочий запуск | NOT CHECKED | No native editor, auth-provider installation, production login or write access claimed / Собственный редактор, установка провайдера авторизации, рабочий вход и доступ на изменение не заявлены |
+
+Cross-service session and challenge reuse, unrelated browser session and prohibited write paths were rejected in tested scenarios. n8n 3.5.6 was tested in isolation; its production deployment was not tested. No new CI result is asserted.
+
+В проверенных сценариях отклонены повторное использование сессий и запросов между сервисами, чужая браузерная сессия и запрещённая запись. n8n 3.5.6 проверен изолированно; рабочая установка не проверялась. Новый результат CI не заявлен.
+
+---
+
 # Public homepage navigation · 2026-12-23 / Навигация публичной главной
 
 [EN](https://antigona.org/) · [RU](https://antigona.org/?lang=ru)
